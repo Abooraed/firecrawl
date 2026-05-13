@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "proxmox": {
+      "type": "local",
+      "command": ["/home/ubuntu/mcp-env/bin/python3", "/home/ubuntu/mcp-proxmox/server.py"],
+      "enabled": true,
+      "timeout": 30000
+    },
+    "opnsense": {
+      "type": "local",
+      "command": ["/home/ubuntu/mcp-env/bin/python3", "/home/ubuntu/mcp-opnsense/server.py"],
+      "enabled": true,
+      "timeout": 30000
+    },
+    "firecrawl-mcp": {
+      "type": "local",
+      "command": ["npx", "-y", "firecrawl-mcp"],
+      "enabled": true,
+      "timeout": 60000
+    }
+  }
+}

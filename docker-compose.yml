@@ -1,0 +1,9 @@
+services:
+  firecrawl-mcp:
+    image: mcp/firecrawl
+    container_name: firecrawl-mcp
+    ports:
+      - "3100:3100"
+    environment:
+      - FIRECRAWL_API_KEY=fc- # optional, use free tier without
+    restart: unless-stopped
